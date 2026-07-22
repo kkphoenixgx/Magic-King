@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  web:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: flutter_web_env
+    volumes:
+      - .:/app
+    environment:
+      - FLUTTER_WEB_PORT=8080
+      - PUB_CACHE=/app/.pub-cache
+    ports:
+      - "8080:8080"
+    tty: true
+    command: ["bash", "-c", "if [ -f pubspec.yaml ]; then python3 /app/watcher.py & flutter run -d web-server --web-hostname 0.0.0.0 --web-port 8080; else echo 'Projeto Flutter não encontrado!'; exit 1; fi"]
+
+  mobile:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: flutter_mobile_env
+    volumes:
+      - .:/app
+      - /dev/bus/usb:/dev/bus/usb
+    privileged: true
+    environment:
+      - PUB_CACHE=/app/.pub-cache
+    tty: true
+    command: ["bash", "-c", "if [ -f pubspec.yaml ]; then python3 /app/watcher.py & flutter run; else echo 'Projeto Flutter não encontrado!'; exit 1; fi"]
