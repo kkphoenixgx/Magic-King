@@ -1,17 +1,19 @@
-# Usa uma imagem oficial e otimizada do Flutter
+# Usa a imagem oficial e otimizada do Flutter (já inclui Dart e Android SDK)
 FROM ghcr.io/cirruslabs/flutter:stable
 
-# Define a pasta onde seu código vai ficar dentro do container
+# Define a pasta onde o código do projeto será montado
 WORKDIR /app
 
-# (Opcional) Aceita as licenças do SDK do Android se o Flutter reclamar
+# Aceita as licenças do SDK do Android
 RUN yes | flutter doctor --android-licenses || true
 
-# Previne o aviso de "dubious ownership" do Git causado por mapeamento de volumes (host vs container)
+# Previne o aviso de "dubious ownership" do Git entre host e container
 RUN git config --global --add safe.directory /app
 
-# Ativa o suporte web para você testar no navegador (já que é o jeito mais fácil via Docker)
+# Ativa o suporte web caso queira testar no navegador
 RUN flutter config --enable-web
 
-# Abre a porta 8080 para o host conseguir acessar o preview do web-server
+# Garante que o adb esteja acessível no PATH para conectar ao emulador
+ENV PATH="/opt/android-sdk-linux/platform-tools:${PATH}"
+
 EXPOSE 8080

@@ -52,20 +52,47 @@ O sistema de dano é visual e estratégico. A vida e o poder das tropas são med
 
 ## Como Iniciar
 
-Siga as instruções abaixo para rodar o jogo localmente no seu ambiente de desenvolvimento:
+O ambiente de desenvolvimento roda 100% em containers (**VS Code Dev Container** + **Emulador Android 14** opcional por profile).
+
+### 1. Subir o Emulador (Linux / Fedora — profile `fedora-nvidia`)
+
+No terminal do host, na pasta do projeto:
 
 ```bash
-# 1. Clone o repositório
-git clone https://github.com/seu-usuario/magic_king.git
+# Libera o X11/XWayland para o container abrir a janela do celular
+xhost +local:
 
-# 2. Entre na pasta do projeto
-cd magic_king
-
-# 3. Inicie o jogo com o Docker (Web + Mobile com Hot Reload)
-./run_all.sh
+# Sobe o Dev Container + Emulador Android 14 (GPU + barra de controles)
+docker compose --profile fedora-nvidia up -d
 ```
 
-*(O script vai subir automaticamente o servidor Web e iniciar a compilação mobile, ativando o Hot Reload graças ao `watcher.py`!)*
+*(Na primeira vez, ou após alterar o `Dockerfile.emulator`, rode com `--build`.)*
+
+### 2. Abrir no VS Code (Dev Container)
+
+1. Abra a pasta do projeto no VS Code.
+2. Aperte `Ctrl+Shift+P` e rode **`Dev Containers: Reopen in Container`**.
+
+### 3. Conectar o Emulador e Rodar o Jogo
+
+Dentro do Dev Container:
+
+1. Conecte o ADB ao emulador rodando a task **`Conectar Emulador (ADB)`** (`Ctrl+Shift+P` → `Tasks: Run Task`) ou direto no terminal:
+   ```bash
+   adb connect emulator:5555
+   ```
+2. Selecione **`sdk gphone64 x86 64`** no canto inferior direito do VS Code.
+3. Aperte **F5** para rodar o *Magic King* (o **Hot Reload** dispara automaticamente ao salvar com `Ctrl+S`).
+
+### Comandos Úteis
+
+```bash
+# Encerrar containers (dev + emulador)
+docker compose --profile fedora-nvidia down
+
+# Subir apenas a versão Web (porta 8080)
+docker compose --profile web up
+```
 
 <div align="center">
   <i>Construído com sangue, engrenagens arcanas e Flutter.</i>

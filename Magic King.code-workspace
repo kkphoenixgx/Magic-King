@@ -14,11 +14,14 @@
 			"dzhavat.bracket-pair-toggler",
 			"PKief.material-icon-theme",
 			"eliostruyf.vscode-hide-comments",
+			"FerrierBenjamin.fold-unfold-all-icone",
+			"pomdtr.excalidraw-editor",
 
 			// theme:
 			"tinaciousdesign.theme-tinaciousdesign",
 			
 			// Workspace Essentials:
+			"ms-vscode-remote.remote-containers",
 			"Dart-Code.dart-code",
 			"Dart-Code.flutter"
 		]

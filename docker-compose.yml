@@ -1,31 +1,84 @@
-version: '3.8'
-
 services:
-  web:
-    build: 
+  dev:
+    build:
       context: .
       dockerfile: Dockerfile
-    container_name: flutter_web_env
+    container_name: magic_king_dev
+    security_opt:
+      - label=disable
     volumes:
       - .:/app
+      - gradle_cache:/root/.gradle
+      - pub_cache:/root/.pub-cache
+    environment:
+      - PUB_CACHE=/root/.pub-cache
+    command: sleep infinity
+    networks:
+      - magic_king_net
+
+  emulator-fedora-nvidia:
+    build:
+      context: .
+      dockerfile: Dockerfile.emulator
+    container_name: magic_king_emulator
+    profiles: ["fedora-nvidia"]
+    init: true
+    privileged: true
+    security_opt:
+      - label=disable
+    shm_size: "2gb"
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    devices:
+      - /dev/kvm:/dev/kvm
+      - /dev/dri:/dev/dri
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - AVD_NAME=magic_king_phone
+      - AVD_DEVICE=pixel_6
+      - EMULATOR_GPU_MODE=${EMULATOR_GPU_MODE:-host}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./.devcontainer/emulator-entrypoint.sh:/usr/local/bin/emulator-entrypoint.sh:ro
+      - ./.devcontainer/emulator-toolbar.py:/usr/local/bin/emulator-toolbar.py:ro
+      - avd_data:/root/.android/avd
+    entrypoint: ["bash", "/usr/local/bin/emulator-entrypoint.sh"]
+    ports:
+      - "5555:5555"
+    networks:
+      magic_king_net:
+        aliases:
+          - emulator
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: magic_king_web
+    profiles: ["web"]
+    security_opt:
+      - label=disable
+    volumes:
+      - .:/app
+      - pub_cache:/root/.pub-cache
     environment:
       - FLUTTER_WEB_PORT=8080
-      - PUB_CACHE=/app/.pub-cache
+      - PUB_CACHE=/root/.pub-cache
     ports:
       - "8080:8080"
     tty: true
-    command: ["bash", "-c", "if [ -f pubspec.yaml ]; then python3 /app/watcher.py & flutter run -d web-server --web-hostname 0.0.0.0 --web-port 8080; else echo 'Projeto Flutter não encontrado!'; exit 1; fi"]
+    command: ["bash", "-c", "flutter run -d web-server --web-hostname 0.0.0.0 --web-port 8080"]
+    networks:
+      - magic_king_net
 
-  mobile:
-    build: 
-      context: .
-      dockerfile: Dockerfile
-    container_name: flutter_mobile_env
-    volumes:
-      - .:/app
-      - /dev/bus/usb:/dev/bus/usb
-    privileged: true
-    environment:
-      - PUB_CACHE=/app/.pub-cache
-    tty: true
-    command: ["bash", "-c", "if [ -f pubspec.yaml ]; then python3 /app/watcher.py & flutter run; else echo 'Projeto Flutter não encontrado!'; exit 1; fi"]
+volumes:
+  gradle_cache:
+  pub_cache:
+  avd_data:
+
+networks:
+  magic_king_net:
+    driver: bridge

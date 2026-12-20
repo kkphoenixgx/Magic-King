@@ -1,0 +1,92 @@
+FROM fedora:latest
+
+ENV ANDROID_SDK_ROOT=/opt/android-sdk \
+    ANDROID_HOME=/opt/android-sdk \
+    SKIP_JDK_VERSION_CHECK=true \
+    PATH="/opt/android-sdk/cmdline-tools/latest/bin:/opt/android-sdk/platform-tools:/opt/android-sdk/emulator:${PATH}"
+
+# Dependências gráficas nativas do Fedora (Mesa/DRI/Vulkan compatíveis com o kernel do host), Qt/XCB, Java e socat
+RUN dnf install -y --setopt=install_weak_deps=False \
+    ca-certificates \
+    curl \
+    unzip \
+    socat \
+    hostname \
+    procps-ng \
+    tzdata \
+    java-25-openjdk-headless \
+    mesa-libGL \
+    mesa-libGLU \
+    mesa-libEGL \
+    mesa-dri-drivers \
+    mesa-vulkan-drivers \
+    vulkan-loader \
+    mesa-libgbm \
+    pulseaudio-libs \
+    alsa-lib \
+    nss \
+    dbus-libs \
+    fontconfig \
+    libX11 \
+    libX11-xcb \
+    libXcomposite \
+    libXcursor \
+    libXi \
+    libXtst \
+    libXrender \
+    libXdamage \
+    libXfixes \
+    libXrandr \
+    libXinerama \
+    libxkbfile \
+    libSM \
+    libICE \
+    libxcb \
+    xcb-util-cursor \
+    xcb-util-wm \
+    xcb-util-image \
+    xcb-util-keysyms \
+    xcb-util-renderutil \
+    libxkbcommon-x11 \
+    && dnf clean all
+
+# Instala o Android Command-line Tools
+RUN mkdir -p "${ANDROID_SDK_ROOT}/cmdline-tools" \
+    && curl -fsSL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o /tmp/cmdline-tools.zip \
+    && unzip -q /tmp/cmdline-tools.zip -d "${ANDROID_SDK_ROOT}/cmdline-tools" \
+    && mv "${ANDROID_SDK_ROOT}/cmdline-tools/cmdline-tools" "${ANDROID_SDK_ROOT}/cmdline-tools/latest" \
+    && rm -f /tmp/cmdline-tools.zip
+
+# Garante 'which' exigido pelo script sdkmanager/avdmanager (após [3/6] para reaproveitar cache)
+RUN dnf install -y --setopt=install_weak_deps=False which && dnf clean all
+
+# Aceita licenças e instala emulator + Android 14 (API 34) x86_64
+RUN (yes || true) | sdkmanager --licenses \
+    && sdkmanager \
+       "platform-tools" \
+       "emulator" \
+       "platforms;android-34" \
+       "system-images;android-34;google_apis;x86_64"
+
+# Instala scrcpy v3.3.4 e Tkinter para a janela do celular + barra de controles (após sdkmanager para preservar cache)
+RUN dnf install -y --setopt=install_weak_deps=False \
+    tar \
+    gzip \
+    sdl2-compat \
+    libusb1 \
+    python3-tkinter \
+    && dnf clean all \
+    && curl -fsSL https://github.com/Genymobile/scrcpy/releases/download/v3.3.4/scrcpy-linux-x86_64-v3.3.4.tar.gz -o /tmp/scrcpy.tar.gz \
+    && tar -xzf /tmp/scrcpy.tar.gz -C /opt \
+    && mv /opt/scrcpy-linux-x86_64-v3.3.4 /opt/scrcpy \
+    && rm -f /tmp/scrcpy.tar.gz \
+    && /opt/scrcpy/scrcpy --version
+
+ENV PATH="/opt/scrcpy:${PATH}"
+
+COPY .devcontainer/emulator-entrypoint.sh /usr/local/bin/emulator-entrypoint.sh
+RUN chmod +x /usr/local/bin/emulator-entrypoint.sh
+
+EXPOSE 5555
+
+ENTRYPOINT ["bash", "/usr/local/bin/emulator-entrypoint.sh"]
