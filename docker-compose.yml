@@ -4,12 +4,15 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: magic_king_dev
+    privileged: true
     security_opt:
       - label=disable
     volumes:
       - .:/app
+      - /dev/bus/usb:/dev/bus/usb
       - gradle_cache:/root/.gradle
       - pub_cache:/root/.pub-cache
+      - adb_keys:/root/.android
     environment:
       - PUB_CACHE=/root/.pub-cache
     command: sleep infinity
@@ -53,6 +56,29 @@ services:
         aliases:
           - emulator
 
+  usb:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: magic_king_usb
+    profiles: ["usb"]
+    privileged: true
+    security_opt:
+      - label=disable
+    volumes:
+      - .:/app
+      - /dev/bus/usb:/dev/bus/usb
+      - gradle_cache:/root/.gradle
+      - pub_cache:/root/.pub-cache
+      - adb_keys:/root/.android
+    environment:
+      - PUB_CACHE=/root/.pub-cache
+    stdin_open: true
+    tty: true
+    command: ["bash", "-c", "echo '📱 Aguardando telefone conectado via USB (ative a Depuração USB)...' && adb start-server && adb wait-for-device && adb devices && flutter run"]
+    networks:
+      - magic_king_net
+
   web:
     build:
       context: .
@@ -78,6 +104,7 @@ volumes:
   gradle_cache:
   pub_cache:
   avd_data:
+  adb_keys:
 
 networks:
   magic_king_net:

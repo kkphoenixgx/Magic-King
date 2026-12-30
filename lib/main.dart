@@ -1,18 +1,22 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'screens/welcome/welcome_screen.dart';
-
 import 'package:flutter/services.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:magic_king/core/app_services.dart';
+import 'screens/welcome/welcome_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  AppServices.instance.imageCachePolicy.applyLobbyBudget();
   
   SystemChrome.setPreferredOrientations([
     DeviceOrientation.landscapeLeft,
     DeviceOrientation.landscapeRight,
-  ]);
+  ])
+    .then( (_) async {
+      await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+      runApp(const MagicKingApp());
+    });
   
-  runApp(const MagicKingApp());
 }
 
 class MagicKingApp extends StatelessWidget {
@@ -21,7 +25,7 @@ class MagicKingApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
-      designSize: const Size(1920, 1080),
+      designSize: const Size(915, 412),
       minTextAdapt: true,
       splitScreenMode: true,
       builder: (_, child) {

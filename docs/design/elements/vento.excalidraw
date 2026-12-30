@@ -1,0 +1,546 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "vento_lin_01",
+      "type": "line",
+      "x": 105.53,
+      "y": 106.15,
+      "width": 113.89,
+      "height": 113.08,
+      "angle": 0,
+      "strokeColor": "#69db7c",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 10,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_vento"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 453905115,
+      "version": 7,
+      "versionNonce": 1502442637,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798478020908,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -0.76,
+          3.1
+        ],
+        [
+          -3.58,
+          5.82
+        ],
+        [
+          -8.12,
+          7.05
+        ],
+        [
+          -13.36,
+          5.93
+        ],
+        [
+          -17.86,
+          2.21
+        ],
+        [
+          -20.09,
+          -3.6
+        ],
+        [
+          -18.96,
+          -10.3
+        ],
+        [
+          -14.14,
+          -16.2
+        ],
+        [
+          -6.25,
+          -19.6
+        ],
+        [
+          3.11,
+          -19.17
+        ],
+        [
+          11.75,
+          -14.47
+        ],
+        [
+          17.38,
+          -6.08
+        ],
+        [
+          18.18,
+          4.37
+        ],
+        [
+          13.36,
+          14.54
+        ],
+        [
+          3.44,
+          21.89
+        ],
+        [
+          -9.71,
+          24.32
+        ],
+        [
+          -23.23,
+          20.71
+        ],
+        [
+          -33.92,
+          11.34
+        ],
+        [
+          -38.92,
+          -2.09
+        ],
+        [
+          -36.54,
+          -16.75
+        ],
+        [
+          -26.69,
+          -29.26
+        ],
+        [
+          -11.09,
+          -36.47
+        ],
+        [
+          7.05,
+          -36.27
+        ],
+        [
+          23.65,
+          -28.13
+        ],
+        [
+          34.72,
+          -13.36
+        ],
+        [
+          37.25,
+          5.05
+        ],
+        [
+          30.09,
+          23.05
+        ],
+        [
+          14.23,
+          36.45
+        ],
+        [
+          -7.19,
+          41.81
+        ],
+        [
+          -29.55,
+          37.41
+        ],
+        [
+          -47.76,
+          23.66
+        ],
+        [
+          -57.34,
+          3.18
+        ],
+        [
+          -55.61,
+          -19.67
+        ],
+        [
+          -42.32,
+          -39.79
+        ],
+        [
+          -19.91,
+          -52.38
+        ],
+        [
+          6.96,
+          -54.17
+        ],
+        [
+          32.35,
+          -44.18
+        ],
+        [
+          50.38,
+          -24.12
+        ],
+        [
+          56.55,
+          1.93
+        ],
+        [
+          48.89,
+          28.28
+        ],
+        [
+          28.5,
+          48.93
+        ],
+        [
+          -0.55,
+          58.91
+        ],
+        [
+          -32.01,
+          55.47
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a0"
+    },
+    {
+      "id": "vento_lin_02",
+      "type": "line",
+      "x": 105.53,
+      "y": 106.15,
+      "width": 113.89,
+      "height": 113.08,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 4.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_vento"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1247422662,
+      "version": 2,
+      "versionNonce": 93575619,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798478009907,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -0.76,
+          3.1
+        ],
+        [
+          -3.58,
+          5.82
+        ],
+        [
+          -8.12,
+          7.05
+        ],
+        [
+          -13.36,
+          5.93
+        ],
+        [
+          -17.86,
+          2.21
+        ],
+        [
+          -20.09,
+          -3.6
+        ],
+        [
+          -18.96,
+          -10.3
+        ],
+        [
+          -14.14,
+          -16.2
+        ],
+        [
+          -6.25,
+          -19.6
+        ],
+        [
+          3.11,
+          -19.17
+        ],
+        [
+          11.75,
+          -14.47
+        ],
+        [
+          17.38,
+          -6.08
+        ],
+        [
+          18.18,
+          4.37
+        ],
+        [
+          13.36,
+          14.54
+        ],
+        [
+          3.44,
+          21.89
+        ],
+        [
+          -9.71,
+          24.32
+        ],
+        [
+          -23.23,
+          20.71
+        ],
+        [
+          -33.92,
+          11.34
+        ],
+        [
+          -38.92,
+          -2.09
+        ],
+        [
+          -36.54,
+          -16.75
+        ],
+        [
+          -26.69,
+          -29.26
+        ],
+        [
+          -11.09,
+          -36.47
+        ],
+        [
+          7.05,
+          -36.27
+        ],
+        [
+          23.65,
+          -28.13
+        ],
+        [
+          34.72,
+          -13.36
+        ],
+        [
+          37.25,
+          5.05
+        ],
+        [
+          30.09,
+          23.05
+        ],
+        [
+          14.23,
+          36.45
+        ],
+        [
+          -7.19,
+          41.81
+        ],
+        [
+          -29.55,
+          37.41
+        ],
+        [
+          -47.76,
+          23.66
+        ],
+        [
+          -57.34,
+          3.18
+        ],
+        [
+          -55.61,
+          -19.67
+        ],
+        [
+          -42.32,
+          -39.79
+        ],
+        [
+          -19.91,
+          -52.38
+        ],
+        [
+          6.96,
+          -54.17
+        ],
+        [
+          32.35,
+          -44.18
+        ],
+        [
+          50.38,
+          -24.12
+        ],
+        [
+          56.55,
+          1.93
+        ],
+        [
+          48.89,
+          28.28
+        ],
+        [
+          28.5,
+          48.93
+        ],
+        [
+          -0.55,
+          58.91
+        ],
+        [
+          -32.01,
+          55.47
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a1"
+    },
+    {
+      "id": "vento_lin_03",
+      "type": "line",
+      "x": 34,
+      "y": 50,
+      "width": 58,
+      "height": 10,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_vento"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1811487165,
+      "version": 2,
+      "versionNonce": 830593005,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798478009907,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          28,
+          -10
+        ],
+        [
+          58,
+          -4
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a2"
+    },
+    {
+      "id": "vento_lin_04",
+      "type": "line",
+      "x": 126,
+      "y": 166,
+      "width": 48,
+      "height": 16,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_vento"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1464409452,
+      "version": 2,
+      "versionNonce": 35236195,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798478009907,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          28,
+          -4
+        ],
+        [
+          48,
+          -16
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a3"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

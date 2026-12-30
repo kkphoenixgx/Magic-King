@@ -63,7 +63,7 @@ No terminal do host, na pasta do projeto:
 xhost +local:
 
 # Sobe o Dev Container + Emulador Android 14 (GPU + barra de controles)
-docker compose --profile fedora-nvidia up -d
+docker compose --profile fedora-nvidia up 
 ```
 
 *(Na primeira vez, ou após alterar o `Dockerfile.emulator`, rode com `--build`.)*
@@ -84,6 +84,17 @@ Dentro do Dev Container:
 2. Selecione **`sdk gphone64 x86 64`** no canto inferior direito do VS Code.
 3. Aperte **F5** para rodar o *Magic King* (o **Hot Reload** dispara automaticamente ao salvar com `Ctrl+S`).
 
+### Rodar no Celular Físico (USB)
+
+Ative a **Depuração USB** no aparelho, conecte o cabo e escolha um dos dois modos:
+
+- **Pelo VS Code (recomendado — F5 + Hot Reload ao salvar):** com o Dev Container (`dev`) aberto, o celular já aparece automaticamente no seletor de dispositivos no canto inferior direito do VS Code (na primeira vez após essa atualização, recrie o container `dev`).
+- **Direto pelo Docker Compose (sem VS Code):**
+  ```bash
+  docker compose --profile usb run --rm usb
+  ```
+  *(Não rode o profile `usb` ao mesmo tempo que o `adb` do container `dev`, para não disputarem a mesma porta USB.)*
+
 ### Comandos Úteis
 
 ```bash
@@ -93,6 +104,12 @@ docker compose --profile fedora-nvidia down
 # Subir apenas a versão Web (porta 8080)
 docker compose --profile web up
 ```
+
+No vscode:  
+  • Para esconder só o spam do emulador: digite !EGL_emulation (o ! funciona como exclusão).
+  • Para ver somente os logs do seu app Flutter (sumindo também os Reloaded ...): digite I/flutter.
+
+
 
 <div align="center">
   <i>Construído com sangue, engrenagens arcanas e Flutter.</i>

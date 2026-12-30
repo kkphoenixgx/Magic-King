@@ -1,0 +1,272 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "raio_lin_01",
+      "type": "line",
+      "x": 116,
+      "y": 26,
+      "width": 80,
+      "height": 150,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#facc15",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_raio"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 146185635,
+      "version": 2,
+      "versionNonce": 1573230988,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477392834,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -54,
+          78
+        ],
+        [
+          -18,
+          78
+        ],
+        [
+          -38,
+          150
+        ],
+        [
+          26,
+          66
+        ],
+        [
+          -12,
+          66
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "raio_lin_04",
+      "type": "line",
+      "x": 46,
+      "y": 62,
+      "width": 12,
+      "height": 16,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_raio"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1292000324,
+      "version": 2,
+      "versionNonce": 887279284,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477392834,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          4,
+          16
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a3"
+    },
+    {
+      "id": "raio_lin_05",
+      "type": "line",
+      "x": 148,
+      "y": 56,
+      "width": 12,
+      "height": 16,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_raio"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1882541499,
+      "version": 2,
+      "versionNonce": 444442252,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477392834,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -10,
+          10
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a4"
+    },
+    {
+      "id": "raio_lin_06",
+      "type": "line",
+      "x": 132,
+      "y": 138,
+      "width": 14,
+      "height": 18,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_raio"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1431466614,
+      "version": 2,
+      "versionNonce": 310302772,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477392834,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a5"
+    },
+    {
+      "id": "raio_lin_07",
+      "type": "line",
+      "x": 54,
+      "y": 134,
+      "width": 12,
+      "height": 6,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_raio"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1706412343,
+      "version": 2,
+      "versionNonce": 2074146060,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477392834,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a6"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

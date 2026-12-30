@@ -25,7 +25,7 @@ class HomeGreenButtons extends StatelessWidget {
       child: Container(
         width: width,
         height: height,
-        margin: EdgeInsets.symmetric(vertical: 10.h),
+        margin: EdgeInsets.symmetric(vertical: 4.h),
         decoration: BoxDecoration(
           gradient: const LinearGradient(
             colors: [

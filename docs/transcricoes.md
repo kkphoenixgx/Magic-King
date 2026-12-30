@@ -46,7 +46,7 @@ TODOS OS "B" COMEÇAM COM 1 E AUMENTAM CONFORME EFEITOS DE CARTA
 
 **16-** TROPAS VOADORAS AO ESCOLHER ATK EM TROPA, BATE NA PRIMEIRA DO B
 
-**17-** TROPAS INVIADAS TEM & NOT
+**17-** TROPAS ENVIADAS TEM **[Símbolo de Movimento Nulo / Q cortado]** NO T *(movimento nulo no turno em que entram)*
 
 **18-** *Qualquer ataque gera reaction.*
 
@@ -69,9 +69,9 @@ TODOS OS "B" COMEÇAM COM 1 E AUMENTAM CONFORME EFEITOS DE CARTA
 * **[Símbolo de Bota]** = MONTARIA
 * **[Símbolo de Escudo]** = DEFENCIVO
 * **[Símbolo de Árvore]** = NATUREZA
-* **[Símbolo de Montanha]** = TERRA
+* **[Símbolo de Quadrado com montanha]** = TERRA
 * **∞** = INFINITO
-* **0** = ABISMO
+* **O** *(círculo vazio)* = ABISMO
 * **[Símbolo de Cruz]** = CURA
 * **[Símbolo de Explosão]** = PRIMORDIAL
 * **[Símbolo de Ampulheta]** = TEMPO
@@ -80,7 +80,7 @@ TODOS OS "B" COMEÇAM COM 1 E AUMENTAM CONFORME EFEITOS DE CARTA
 
 #### **ATRIBUTOS E DANOS**
 
-* **TROPAS:** 100 PV | 1 D 6 DANO *(Anotação de um '1' sobre um 'X' ou 'K')*
+* **TROPAS:** `1D6 PV` | `1/X D6 DANO` *(Anotação de um '1' sobre um 'X' antes de `D6 DANO`)*
 * **CONSTRUÇÃO:** V = 0
 * **DANOS:** (TODOS B.)
 * **[Símbolo de Alvo]** ↳ EM ÁREA
@@ -88,9 +88,9 @@ TODOS OS "B" COMEÇAM COM 1 E AUMENTAM CONFORME EFEITOS DE CARTA
 
 #### **TIPOS DE CARTA**
 
-* **[Retângulo vazio]** (SEM DANO) ↳ CARTAS SPELL *(Ex: SD63)*
+* **[Retângulo vazio]** (SEM DANO) ↳ CARTAS SPELL *(Ex: 3D6)*
 * **[Retângulo com preenchimento abaixo]** (COM DANO) ↳ MONSTRO (TROPA)
-* **[Retângulo com listra diagonal]** (COM LISTRA PRETA) ↳ EQUIPAMENTOS ↳ SE JUNTAM A CARTA, SOMAM O DANO AO DANO DA CARTA OU ATIVAM SPELLS "EFEITOS", SÓ EQUIPADAS E TROPAS E CONSTRUÇÕES
+* **[Retângulo com listra diagonal]** (COM LISTRA PRETA) ↳ EQUIPAMENTOS ↳ SE JUNTAM A CARTA, SOMAM O DANO AO DANO DA CARTA OU ATIVAM SPELLS "EFEITOS", SÓ EQUIPADAS EM TROPAS E CONSTRUÇÕES
 * **[Retângulo com quadradinho dentro]** (COM PV PONTO DE VIDA) ↳ CONSTRUÇÃO
 
 #### **COLEÇÕES**
@@ -133,9 +133,9 @@ TODOS OS "B" COMEÇAM COM 1 E AUMENTAM CONFORME EFEITOS DE CARTA
 * **ATK** = Ataque *(Anotação na margem direita: + 1 de mana por turno = + 1 MPT)*
 * **X M P T** ↳ X = Quantidade M = MANA P = POR T = TURNO
 * **[Símbolo de Duas Gotas]** = SANGUE
-* **Q** = Quadrado *(Desenhos de pequenos blocos compostos de 4 pontos)* ↳ cada • é um Q; Cada B têm 4 Q.
+* **Q** = Quadrado *(Desenhos de pequenos blocos compostos de pontos)* ↳ cada • é um Q; cada B têm **∞ Q** *(infinitos quadrados)*.
 * **↓** = Quando ( ↓ ATK ↳ X ) = Quando ATK, acontece X
-* **/** = Para cada
+* **:** = Para cada
 * **◎** = O ALVO
 * **▽** = SELF, A PRÓPRIA CARTA
 * **△** = INIMIGO
@@ -162,25 +162,37 @@ TODOS OS "B" COMEÇAM COM 1 E AUMENTAM CONFORME EFEITOS DE CARTA
 
 *(Anotações no canto superior direito)*
 
-* **^** = depende da força
-* **↑** = Ganha
+* **⇧ (seta vazada / `^`)** = Depende da força
+* **→ / ↑ (seta preenchida)** = Ganha
 * **+** = Aumenta
-* **T** = Empate
+* **T (`⊣`)** = Enfraquece
 
-*(A página contém um diagrama visual complexo conectando os vários símbolos elementais entre si através de setas. Logo abaixo do diagrama, há uma tabela que resume as regras de prioridade e interações):*
+*(A página contém um grafo visual conectando os símbolos elementais entre si e, logo abaixo, uma tabela resumindo as regras de prioridade e interações):*
 
-| Interações (Coluna Esquerda) | Interações (Coluna Direita) |
+#### **Tabela de Interações (parte inferior da Imagem 7)**
+
+| Coluna Esquerda | Coluna Direita |
 | --- | --- |
-| **[Símbolo de Montanha]** -> **[Símbolo de Árvore]** | **[Símbolo de Explosão/Primordial]** - |
-| **[Símbolo de Árvore]** -> **[Símbolo de Gota]** | **[Símbolo de Ampulheta]** -> **[Símbolo de Explosão/Primordial]** |
-| **[Símbolo de Lua]** -> **[Símbolo de Montanha]** | **∞** - | + **[Símbolo de Ampulheta]** | -> **[Símbolo de Explosão/Primordial]** |
-| **[Símbolo de Espiral]** -> **[Símbolo de Montanha]** | + **[Símbolo de Bota]** |  |
-| **[Símbolo de Raio]** -> **[Símbolo de Espiral]** |  |
-| **[Símbolo de Muro/Quadrado]** -> **[Símbolo de Raio]** |  |
-| **[Símbolo de Fogo]** -> **[Símbolo de Lua]** |  |
-| **[Símbolo de Lua]** -> **[Símbolo de Cruz]** | + **[Símbolo de Espadas]** |  |
-| **[Símbolo de Cálice]** -> **[Símbolo de Espadas]** |  |
-| **[Símbolo de Estrela]** - | + **[Símbolo de Cálice]** |  |
-| **[Símbolo de Espadas com traço/rasurado]** -> **[Símbolo de Bota]** | |  |
-| **[Símbolo de Bota]** -> **[Símbolo de Cálice]** |  |
-| **0** , - | + **[Símbolo de Lua]** | -> **[Símbolo de Explosão/Primordial]** |  |
+| **Fogo** `[Chama]` → **Natureza** `[Árvore]` | **Primordial** `[Explosão]` `-` |
+| **Natureza** `[Árvore]` → **Água** `[Gota]` | **Tempo** `[Ampulheta]` → **Primordial** `[Explosão]` |
+| **Água** `[Gota]` → **Fogo** `[Chama]` | **Infinito** `∞` `-` \| `+` **Tempo** `[Ampulheta]` \| `⇧` **Primordial** `[Explosão]` |
+| **Vento** `[Espiral]` → **Fogo** `[Chama]` \| `+` **Montaria** `[Bota]` | |
+| **Raio** `[Raio]` → **Vento** `[Espiral]` | |
+| **Terra** `[Quadrado/Montanha]` → **Raio** `[Raio]` | |
+| **Luz** `[Sol]` → **Noturno** `[Lua]` | |
+| **Noturno** `[Lua]` → **Cura** `[Cruz]` \| `+` **Combate** `[Espadas]` | |
+| **Arcano** `[Cálice/Y]` → **Combate** `[Espadas]` | |
+| **Mágico** `[Estrela]` `-` \| `+` **Arcano** `[Cálice/Y]` | |
+| **Combate** `[Espadas]` → **Montaria** `[Bota]` | |
+| **Montaria** `[Bota]` → **Arcano** `[Cálice/Y]` | |
+| **Abismo** `O` `-` \| `+` **Noturno** `[Lua]` \| `T` **Luz** `[Sol]` | |
+
+#### **Relações adicionais visíveis no Grafo (parte superior da Imagem 7)**
+
+* **Gelo** `[Floco de Neve]` `⇧` *(depende da força)* **Fogo** `[Chama]` \| `→` *(ganha)* **Natureza** `[Árvore]`
+* **Raio** `→` **Água** *(além de `→` Vento)*
+* **Água** `→` **Terra** *(além de `→` Fogo)*
+* **Natureza** `+` **Terra** \| `+` **Luz** *(além de `→` Água)*
+* **Luz** `T` *(enfraquece)* **Combate** *(além de `→` Noturno)*
+* **Combate** `+` **Cura**
+* **Infinito** `+` **Natureza** *(além de `+` Tempo e `⇧` Primordial)*

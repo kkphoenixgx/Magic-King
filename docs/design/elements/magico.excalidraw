@@ -1,0 +1,242 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "magico_lin_01",
+      "type": "line",
+      "x": 92,
+      "y": 44,
+      "width": 117.94,
+      "height": 112.16,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_magico"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1695360456,
+      "version": 9,
+      "versionNonce": 379180916,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477720578,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          15.28,
+          40.97
+        ],
+        [
+          58.97,
+          42.84
+        ],
+        [
+          24.73,
+          70.03
+        ],
+        [
+          36.44,
+          112.16
+        ],
+        [
+          0,
+          88
+        ],
+        [
+          -36.44,
+          112.16
+        ],
+        [
+          -24.73,
+          70.03
+        ],
+        [
+          -58.97,
+          42.84
+        ],
+        [
+          -15.28,
+          40.97
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "magico_lin_02",
+      "type": "line",
+      "x": 92,
+      "y": 74,
+      "width": 60.86,
+      "height": 57.89,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#96f2d7",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_magico"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 312959702,
+      "version": 6,
+      "versionNonce": 898911436,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477716748,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          8.23,
+          20.67
+        ],
+        [
+          30.43,
+          22.11
+        ],
+        [
+          13.31,
+          36.33
+        ],
+        [
+          18.81,
+          57.89
+        ],
+        [
+          0,
+          46
+        ],
+        [
+          -18.81,
+          57.89
+        ],
+        [
+          -13.31,
+          36.33
+        ],
+        [
+          -30.43,
+          22.11
+        ],
+        [
+          -8.23,
+          20.67
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a1"
+    },
+    {
+      "id": "magico_ell_03",
+      "type": "ellipse",
+      "x": 78,
+      "y": 68.8,
+      "width": 12,
+      "height": 6.4,
+      "angle": -0.7,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_magico"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 533883617,
+      "version": 2,
+      "versionNonce": 2000074740,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477681755,
+      "link": null,
+      "locked": false,
+      "index": "a2"
+    },
+    {
+      "id": "magico_ell_04",
+      "type": "ellipse",
+      "x": 73,
+      "y": 81.8,
+      "width": 6,
+      "height": 4.4,
+      "angle": -0.4,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_magico"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1693026687,
+      "version": 2,
+      "versionNonce": 1185411404,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477681755,
+      "link": null,
+      "locked": false,
+      "index": "a3"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

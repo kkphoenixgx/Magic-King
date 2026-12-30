@@ -4,7 +4,9 @@ import tkinter as tk
 
 ADB = "/opt/android-sdk/platform-tools/adb"
 SERIAL = "emulator-5554"
-rotation_state = 0
+# Modos: "auto" (obedece o app) -> "landscape" (1) -> "portrait" (0)
+rotation_mode = "auto"
+rotate_label = None
 
 BG = "#1e1e1e"
 BTN_BG = "#2b2b2b"
@@ -21,13 +23,33 @@ def run_adb(*args):
 
 
 def toggle_rotation():
-    global rotation_state
-    # Alterna direto entre Paisagem (1) e Retrato (0)
-    rotation_state = 1 if rotation_state == 0 else 0
-    cmd = (
-        f"{ADB} -s {SERIAL} shell wm fixed-to-user-rotation enabled && "
-        f"{ADB} -s {SERIAL} shell wm user-rotation lock {rotation_state}"
-    )
+    global rotation_mode
+    if rotation_mode == "auto":
+        rotation_mode = "landscape"
+        label = "Paisagem"
+        cmd = (
+            f"{ADB} -s {SERIAL} shell wm fixed-to-user-rotation enabled && "
+            f"{ADB} -s {SERIAL} shell wm user-rotation lock 1"
+        )
+    elif rotation_mode == "landscape":
+        rotation_mode = "portrait"
+        label = "Retrato"
+        cmd = (
+            f"{ADB} -s {SERIAL} shell wm fixed-to-user-rotation enabled && "
+            f"{ADB} -s {SERIAL} shell wm user-rotation lock 0"
+        )
+    else:
+        rotation_mode = "auto"
+        label = "Auto"
+        cmd = (
+            f"{ADB} -s {SERIAL} shell wm set-ignore-orientation-request false && "
+            f"{ADB} -s {SERIAL} shell wm fixed-to-user-rotation disabled && "
+            f"{ADB} -s {SERIAL} shell wm user-rotation free && "
+            f"{ADB} -s {SERIAL} shell settings put system accelerometer_rotation 1"
+        )
+
+    if rotate_label is not None:
+        rotate_label.config(text=label)
     subprocess.Popen(["bash", "-c", cmd])
 
 
@@ -90,6 +112,8 @@ for draw_fn, label, cmd in buttons:
 
     lbl = tk.Label(frame, text=label, bg=BTN_BG, fg=FG, font=("Sans", 8))
     lbl.pack(padx=8, pady=(0, 5))
+    if cmd is toggle_rotation:
+        rotate_label = lbl
 
     def bind_all(w, f=frame, c=canvas, l=lbl, action=cmd):
         w.bind("<Button-1>", lambda _e: action())

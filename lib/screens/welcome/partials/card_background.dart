@@ -17,9 +17,9 @@ class _CardBackgroundState extends State<CardBackground> with SingleTickerProvid
   final int cardInColumns = 15;
   final List<double> columnsSpeed = const [0.8, 0.6, 0.8, 0.5, 0.8, 1.0, 0.7, 0.9, 0.9];
   
-  double get bricksOffset => 215.0.h;
-  double get verticalColumnGap => 40.0.h;
-  double get horizontalGap => 230.0.h;
+  double get bricksOffset => 82.0.h;
+  double get verticalColumnGap => 15.0.h;
+  double get horizontalGap => 88.0.h;
 
 
   late Ticker _ticker;
@@ -46,52 +46,55 @@ class _CardBackgroundState extends State<CardBackground> with SingleTickerProvid
 
   @override
   Widget build(BuildContext context) {
-    return Transform.rotate(
-      angle: math.pi/-4,
-      child: OverflowBox(
-        maxWidth: double.infinity,
-        maxHeight: double.infinity,
-        
-        child: Row( 
-          mainAxisAlignment: MainAxisAlignment.center, 
-          
-          children: [
-            for (int i = 0; i < columns; i++)
-              Align(
-                widthFactor: 1,
-                child: ValueListenableBuilder<double>(
-                  valueListenable: _time,
-                  builder: (context, timeValue, child) {
+    return RepaintBoundary(
+      child: Transform.rotate(
+        angle: math.pi / -4,
+        child: OverflowBox(
+          maxWidth: double.infinity,
+          maxHeight: double.infinity,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              for (int i = 0; i < columns; i++)
+                Align(
+                  widthFactor: 1,
+                  child: RepaintBoundary(
+                    child: ValueListenableBuilder<double>(
+                      valueListenable: _time,
+                      builder: (context, timeValue, child) {
+                        final scrollOffset =
+                            timeValue * columnsSpeed[i % columnsSpeed.length] * 40;
+                        final totalCardStride = 134.0.h + (verticalColumnGap * 2);
+                        final loopedOffset = scrollOffset % totalCardStride;
+                        final brickShift = (i % 2 != 0) ? bricksOffset : 0.0;
 
-                    double scrollOffset = _time.value * columnsSpeed[i % columnsSpeed.length] * 40;
-
-                    double totalCardStride = 350.0.h + (verticalColumnGap * 2);
-                    double loopedOffset = scrollOffset % totalCardStride;
-
-                    double brickShift = (i % 2 != 0) ? bricksOffset : 0.0;
-
-                    return Transform.translate(
-                      offset: Offset(0, brickShift + loopedOffset), 
-                      child: child
-                    );
-                  },
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      for (int j = 0; j < cardInColumns; j++)
-                        Padding(
-                          padding: EdgeInsets.symmetric(vertical: verticalColumnGap, horizontal: 0.0), 
-                          child: GameCard(width: horizontalGap),
-                          // child: Container(color: Colors.red, child: GameCard(width: horizontalGap) ),
-                        )
-
-                    ]
-                  )
-                )
-              )
-          ]
+                        return Transform.translate(
+                          offset: Offset(0, brickShift + loopedOffset),
+                          child: child,
+                        );
+                      },
+                      child: RepaintBoundary(
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            for (int j = 0; j < cardInColumns; j++)
+                              Padding(
+                                padding: EdgeInsets.symmetric(
+                                  vertical: verticalColumnGap,
+                                  horizontal: 0.0,
+                                ),
+                                child: GameCard(width: horizontalGap),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+            ],
+          ),
         ),
-      )
+      ),
     );
   }
 

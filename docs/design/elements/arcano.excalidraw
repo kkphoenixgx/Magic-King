@@ -1,0 +1,290 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "arcano_lin_03",
+      "type": "line",
+      "x": 100,
+      "y": 174,
+      "width": 0,
+      "height": 88,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 7,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 746171906,
+      "version": 2,
+      "versionNonce": 256455967,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -88
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a2"
+    },
+    {
+      "id": "arcano_lin_04",
+      "type": "line",
+      "x": 100,
+      "y": 92,
+      "width": 44,
+      "height": 48,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 6.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 807402303,
+      "version": 2,
+      "versionNonce": 1290235985,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -44,
+          -48
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a3"
+    },
+    {
+      "id": "arcano_lin_05",
+      "type": "line",
+      "x": 100,
+      "y": 92,
+      "width": 44,
+      "height": 48,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 6.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1521585353,
+      "version": 2,
+      "versionNonce": 1807956287,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          44,
+          -48
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a4"
+    },
+    {
+      "id": "arcano_ell_06",
+      "type": "ellipse",
+      "x": 76,
+      "y": 38,
+      "width": 48,
+      "height": 48,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#2e1065",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1197323429,
+      "version": 2,
+      "versionNonce": 269958705,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "index": "a5"
+    },
+    {
+      "id": "arcano_lin_07",
+      "type": "line",
+      "x": 100,
+      "y": 48,
+      "width": 0,
+      "height": 26,
+      "angle": 0,
+      "strokeColor": "#ffffff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 885017063,
+      "version": 2,
+      "versionNonce": 245872991,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          26
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a6"
+    },
+    {
+      "id": "arcano_ell_08",
+      "type": "ellipse",
+      "x": 107,
+      "y": 47.2,
+      "width": 10,
+      "height": 5.6,
+      "angle": 0.5,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 979717012,
+      "version": 2,
+      "versionNonce": 1540509713,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "index": "a7"
+    },
+    {
+      "id": "arcano_ell_09",
+      "type": "ellipse",
+      "x": 93,
+      "y": 167,
+      "width": 14,
+      "height": 14,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#a855f7",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_arcano"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1857745846,
+      "version": 2,
+      "versionNonce": 1028076927,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477422753,
+      "link": null,
+      "locked": false,
+      "index": "a8"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

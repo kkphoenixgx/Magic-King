@@ -1,0 +1,206 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "infinito_lin_03",
+      "type": "line",
+      "x": 160,
+      "y": 100,
+      "width": 120,
+      "height": 39.02,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_infinito"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 88647756,
+      "version": 2,
+      "versionNonce": 1118214944,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477602546,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2.64,
+          9.3
+        ],
+        [
+          -9.52,
+          16.11
+        ],
+        [
+          -18.43,
+          19.4
+        ],
+        [
+          -27.48,
+          19.51
+        ],
+        [
+          -35.7,
+          17.38
+        ],
+        [
+          -42.86,
+          13.86
+        ],
+        [
+          -49.1,
+          9.56
+        ],
+        [
+          -54.71,
+          4.86
+        ],
+        [
+          -60,
+          0
+        ],
+        [
+          -65.29,
+          -4.86
+        ],
+        [
+          -70.9,
+          -9.56
+        ],
+        [
+          -77.14,
+          -13.86
+        ],
+        [
+          -84.3,
+          -17.38
+        ],
+        [
+          -92.52,
+          -19.51
+        ],
+        [
+          -101.57,
+          -19.4
+        ],
+        [
+          -110.48,
+          -16.11
+        ],
+        [
+          -117.36,
+          -9.3
+        ],
+        [
+          -120,
+          0
+        ],
+        [
+          -117.36,
+          9.3
+        ],
+        [
+          -110.48,
+          16.11
+        ],
+        [
+          -101.57,
+          19.4
+        ],
+        [
+          -92.52,
+          19.51
+        ],
+        [
+          -84.3,
+          17.38
+        ],
+        [
+          -77.14,
+          13.86
+        ],
+        [
+          -70.9,
+          9.56
+        ],
+        [
+          -65.29,
+          4.86
+        ],
+        [
+          -60,
+          0
+        ],
+        [
+          -54.71,
+          -4.86
+        ],
+        [
+          -49.1,
+          -9.56
+        ],
+        [
+          -42.86,
+          -13.86
+        ],
+        [
+          -35.7,
+          -17.38
+        ],
+        [
+          -27.48,
+          -19.51
+        ],
+        [
+          -18.43,
+          -19.4
+        ],
+        [
+          -9.52,
+          -16.11
+        ],
+        [
+          -2.64,
+          -9.3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a2"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

@@ -1,0 +1,168 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "cura_lin_01",
+      "type": "line",
+      "x": 78,
+      "y": 36,
+      "width": 128,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#e64980",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_cura"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 118329213,
+      "version": 4,
+      "versionNonce": 1438198573,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477495931,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          44,
+          42
+        ],
+        [
+          86,
+          42
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          44,
+          86
+        ],
+        [
+          44,
+          128
+        ],
+        [
+          0,
+          128
+        ],
+        [
+          0,
+          86
+        ],
+        [
+          -42,
+          86
+        ],
+        [
+          -42,
+          42
+        ],
+        [
+          0,
+          42
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "cura_ell_02",
+      "type": "ellipse",
+      "x": 86,
+      "y": 50.8,
+      "width": 12,
+      "height": 6.4,
+      "angle": -0.4,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_cura"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1303408649,
+      "version": 2,
+      "versionNonce": 341550755,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477479697,
+      "link": null,
+      "locked": false,
+      "index": "a1"
+    },
+    {
+      "id": "cura_ell_03",
+      "type": "ellipse",
+      "x": 49,
+      "y": 89.2,
+      "width": 10,
+      "height": 5.6,
+      "angle": -0.4,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_cura"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 434109498,
+      "version": 2,
+      "versionNonce": 764528909,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477479697,
+      "link": null,
+      "locked": false,
+      "index": "a2"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

@@ -1,0 +1,421 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "montaria_lin_01",
+      "type": "line",
+      "x": 32.272331119526456,
+      "y": 100.04556902580353,
+      "width": 127.72766888047354,
+      "height": 91.87377812719647,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#f59e0b",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 885923290,
+      "version": 432,
+      "versionNonce": 383643397,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477764315,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          11.727668880473544,
+          -30.04556902580353
+        ],
+        [
+          16.30967144692525,
+          -39.919347153000004
+        ],
+        [
+          33.775021005736875,
+          -35.01189443057828
+        ],
+        [
+          49.727668880473544,
+          -18.04556902580353
+        ],
+        [
+          97.72766888047354,
+          -16.04556902580353
+        ],
+        [
+          119.72766888047354,
+          -8.04556902580353
+        ],
+        [
+          127.72766888047354,
+          13.95443097419647
+        ],
+        [
+          121.72766888047354,
+          51.95443097419647
+        ],
+        [
+          107.72766888047354,
+          51.95443097419647
+        ],
+        [
+          103.72766888047354,
+          21.95443097419647
+        ],
+        [
+          51.727668880473544,
+          21.95443097419647
+        ],
+        [
+          31.727668880473544,
+          45.95443097419647
+        ],
+        [
+          19.727668880473544,
+          37.95443097419647
+        ],
+        [
+          33.727668880473544,
+          11.95443097419647
+        ],
+        [
+          20.052344758924647,
+          -7.93530461252513
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "montaria_lin_02",
+      "type": "line",
+      "x": 64,
+      "y": 60,
+      "width": 20,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#92400e",
+      "fillStyle": "solid",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 775298297,
+      "version": 2,
+      "versionNonce": 2040501285,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477739218,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a1"
+    },
+    {
+      "id": "montaria_lin_03",
+      "type": "line",
+      "x": 90,
+      "y": 84,
+      "width": 36,
+      "height": 24,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#dc2626",
+      "fillStyle": "solid",
+      "strokeWidth": 3.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1528290385,
+      "version": 2,
+      "versionNonce": 552529067,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477739218,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          24
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a2"
+    },
+    {
+      "id": "montaria_ell_04",
+      "type": "ellipse",
+      "x": 46.8,
+      "y": 70.8,
+      "width": 6.4,
+      "height": 6.4,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#14101C",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 842142108,
+      "version": 2,
+      "versionNonce": 1531168645,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477739218,
+      "link": null,
+      "locked": false,
+      "index": "a3"
+    },
+    {
+      "id": "montaria_lin_05",
+      "type": "line",
+      "x": 156,
+      "y": 96,
+      "width": 22,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1629286968,
+      "version": 2,
+      "versionNonce": 1096949579,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477739218,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          16,
+          32
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a4"
+    },
+    {
+      "id": "montaria_lin_06",
+      "type": "line",
+      "x": 154,
+      "y": 70,
+      "width": 24,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 639533216,
+      "version": 2,
+      "versionNonce": 348819173,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477739218,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a5"
+    },
+    {
+      "id": "montaria_lin_07",
+      "type": "line",
+      "x": 164,
+      "y": 82,
+      "width": 20,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_montaria"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 109866286,
+      "version": 2,
+      "versionNonce": 1578499563,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477739218,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a6"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

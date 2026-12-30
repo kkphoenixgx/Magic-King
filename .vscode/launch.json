@@ -2,7 +2,15 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Magic King (Debug)",
+      "name": "Magic King (Emulador)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "emulator:5555",
+      "preLaunchTask": "Conectar Emulador (ADB)"
+    },
+    {
+      "name": "Magic King (Dispositivo Selecionado)",
       "request": "launch",
       "type": "dart",
       "program": "lib/main.dart"

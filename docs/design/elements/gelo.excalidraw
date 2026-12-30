@@ -1,0 +1,783 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "gelo_lin_01",
+      "type": "line",
+      "x": 100.0,
+      "y": 26.0,
+      "width": 148.0,
+      "height": 148.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#7dd3fc",
+      "fillStyle": "solid",
+      "strokeWidth": 4.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1036905322,
+      "version": 1,
+      "versionNonce": 1410617015,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          9.18,
+          51.83
+        ],
+        [
+          52.33,
+          21.67
+        ],
+        [
+          22.17,
+          64.82
+        ],
+        [
+          74.0,
+          74.0
+        ],
+        [
+          22.17,
+          83.18
+        ],
+        [
+          52.33,
+          126.33
+        ],
+        [
+          9.18,
+          96.17
+        ],
+        [
+          0.0,
+          148.0
+        ],
+        [
+          -9.18,
+          96.17
+        ],
+        [
+          -52.33,
+          126.33
+        ],
+        [
+          -22.17,
+          83.18
+        ],
+        [
+          -74.0,
+          74.0
+        ],
+        [
+          -22.17,
+          64.82
+        ],
+        [
+          -52.33,
+          21.67
+        ],
+        [
+          -9.18,
+          51.83
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true
+    },
+    {
+      "id": "gelo_lin_02",
+      "type": "line",
+      "x": 115.31,
+      "y": 63.04,
+      "width": 73.91,
+      "height": 73.91,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#e0f2fe",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1109816951,
+      "version": 1,
+      "versionNonce": 954634581,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -3.99,
+          25.64
+        ],
+        [
+          21.65,
+          21.65
+        ],
+        [
+          0.69,
+          36.96
+        ],
+        [
+          21.65,
+          52.26
+        ],
+        [
+          -3.99,
+          48.27
+        ],
+        [
+          0.0,
+          73.91
+        ],
+        [
+          -15.31,
+          52.96
+        ],
+        [
+          -30.61,
+          73.91
+        ],
+        [
+          -26.62,
+          48.27
+        ],
+        [
+          -52.26,
+          52.26
+        ],
+        [
+          -31.31,
+          36.96
+        ],
+        [
+          -52.26,
+          21.65
+        ],
+        [
+          -26.62,
+          25.64
+        ],
+        [
+          -30.61,
+          0.0
+        ],
+        [
+          -15.31,
+          20.96
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true
+    },
+    {
+      "id": "gelo_lin_03",
+      "type": "line",
+      "x": 44.0,
+      "y": 100.0,
+      "width": 112.0,
+      "height": 0.5,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1142784533,
+      "version": 1,
+      "versionNonce": 855868223,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          112.0,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_04",
+      "type": "line",
+      "x": 60.4,
+      "y": 60.4,
+      "width": 79.2,
+      "height": 79.2,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 609550539,
+      "version": 1,
+      "versionNonce": 1435158178,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          79.2,
+          79.2
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_05",
+      "type": "line",
+      "x": 100.0,
+      "y": 44.0,
+      "width": 0.5,
+      "height": 112.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 553282893,
+      "version": 1,
+      "versionNonce": 23789631,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          112.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_06",
+      "type": "line",
+      "x": 139.6,
+      "y": 60.4,
+      "width": 79.2,
+      "height": 79.2,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 992148432,
+      "version": 1,
+      "versionNonce": 797137396,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -79.2,
+          79.2
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_ell_07",
+      "type": "ellipse",
+      "x": 87,
+      "y": 87,
+      "width": 10,
+      "height": 6,
+      "angle": -0.6,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1807767269,
+      "version": 1,
+      "versionNonce": 1451909898,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "gelo_lin_08",
+      "type": "line",
+      "x": 39.35,
+      "y": 39.5,
+      "width": 1.3,
+      "height": 13.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 235075452,
+      "version": 1,
+      "versionNonce": 1915966352,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.3,
+          13.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_09",
+      "type": "line",
+      "x": 33.5,
+      "y": 46.52,
+      "width": 13.0,
+      "height": 1.17,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1955247169,
+      "version": 1,
+      "versionNonce": 879102568,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          13.0,
+          -1.17
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_10",
+      "type": "line",
+      "x": 35.97,
+      "y": 42.1,
+      "width": 7.93,
+      "height": 7.93,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.87,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 423308153,
+      "version": 1,
+      "versionNonce": 652188398,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          7.93,
+          7.93
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_11",
+      "type": "line",
+      "x": 43.77,
+      "y": 42.42,
+      "width": 7.34,
+      "height": 7.34,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.87,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1628564727,
+      "version": 1,
+      "versionNonce": 1578114980,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -7.34,
+          7.34
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_12",
+      "type": "line",
+      "x": 161.35,
+      "y": 149.5,
+      "width": 1.3,
+      "height": 13.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1481475694,
+      "version": 1,
+      "versionNonce": 1232874304,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.3,
+          13.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_13",
+      "type": "line",
+      "x": 155.5,
+      "y": 156.52,
+      "width": 13.0,
+      "height": 1.17,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 77236566,
+      "version": 1,
+      "versionNonce": 1970870246,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          13.0,
+          -1.17
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_14",
+      "type": "line",
+      "x": 157.97,
+      "y": 152.1,
+      "width": 7.93,
+      "height": 7.93,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.87,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1561990743,
+      "version": 1,
+      "versionNonce": 1931753019,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          7.93,
+          7.93
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "gelo_lin_15",
+      "type": "line",
+      "x": 165.77,
+      "y": 152.43,
+      "width": 7.34,
+      "height": 7.34,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.87,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_gelo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 855566547,
+      "version": 1,
+      "versionNonce": 1254834828,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -7.34,
+          7.34
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

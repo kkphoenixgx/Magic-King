@@ -1,0 +1,174 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "noturno_lin_01",
+      "type": "line",
+      "x": 132,
+      "y": 42,
+      "width": 108,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#ffec99",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_noturno"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 320471595,
+      "version": 3,
+      "versionNonce": 1077433602,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477808159,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -38,
+          -4
+        ],
+        [
+          -72,
+          16
+        ],
+        [
+          -86,
+          56
+        ],
+        [
+          -74,
+          100
+        ],
+        [
+          -40,
+          124
+        ],
+        [
+          4,
+          120
+        ],
+        [
+          22,
+          102
+        ],
+        [
+          -8,
+          100
+        ],
+        [
+          -34,
+          84
+        ],
+        [
+          -42,
+          56
+        ],
+        [
+          -32,
+          28
+        ],
+        [
+          -8,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "noturno_ell_02",
+      "type": "ellipse",
+      "x": 65.5,
+      "y": 70.8,
+      "width": 13,
+      "height": 6.4,
+      "angle": -1,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_noturno"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1003855041,
+      "version": 2,
+      "versionNonce": 70732802,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477784150,
+      "link": null,
+      "locked": false,
+      "index": "a1"
+    },
+    {
+      "id": "noturno_ell_03",
+      "type": "ellipse",
+      "x": 60.5,
+      "y": 89.5,
+      "width": 7,
+      "height": 5,
+      "angle": -1.2,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_noturno"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 102373668,
+      "version": 2,
+      "versionNonce": 1991568670,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477784150,
+      "link": null,
+      "locked": false,
+      "index": "a2"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

@@ -38,9 +38,12 @@ dependencies:
   google_fonts: ^8.2.0
   flutter_screenutil: ^5.9.3
   flutter_animate: ^4.5.0
+  lucide_icons_flutter: ^4.0.5
 
 dev_dependencies:
   flutter_test:
+    sdk: flutter
+  integration_test:
     sdk: flutter
   flutter_launcher_icons: ^0.13.1
   flutter_native_splash: ^2.4.1
@@ -73,6 +76,11 @@ flutter:
   assets:
     - assets/images/
     - assets/images/button_details/
+    - assets/images/elements/
+    - assets/images/cards/frente/
+    - assets/images/cards/fundo/
+    - assets/images/arena_props/observatory/
+    - assets/images/arena_props/parchment/
 
   fonts:
     - family: ExcalidrawFont

@@ -1,0 +1,213 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "agua_lin_01",
+      "type": "line",
+      "x": 100,
+      "y": 32,
+      "width": 96,
+      "height": 138,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#38bdf8",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_agua"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 601526727,
+      "version": 2,
+      "versionNonce": 282074880,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477410573,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          24,
+          40
+        ],
+        [
+          46,
+          76
+        ],
+        [
+          48,
+          102
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          0,
+          138
+        ],
+        [
+          -32,
+          128
+        ],
+        [
+          -48,
+          102
+        ],
+        [
+          -46,
+          76
+        ],
+        [
+          -24,
+          40
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "agua_lin_02",
+      "type": "line",
+      "x": 74,
+      "y": 118,
+      "width": 18,
+      "height": 34,
+      "angle": 0,
+      "strokeColor": "#e0f2fe",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_agua"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1373033120,
+      "version": 2,
+      "versionNonce": 990204160,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477410573,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          18,
+          34
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a1"
+    },
+    {
+      "id": "agua_ell_03",
+      "type": "ellipse",
+      "x": 75,
+      "y": 94.2,
+      "width": 14,
+      "height": 7.6,
+      "angle": -1.1,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_agua"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 455147813,
+      "version": 2,
+      "versionNonce": 1601453824,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477410573,
+      "link": null,
+      "locked": false,
+      "index": "a2"
+    },
+    {
+      "id": "agua_ell_04",
+      "type": "ellipse",
+      "x": 72.5,
+      "y": 109.5,
+      "width": 7,
+      "height": 5,
+      "angle": -0.8,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_agua"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1374695168,
+      "version": 2,
+      "versionNonce": 808661248,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477410573,
+      "link": null,
+      "locked": false,
+      "index": "a3"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

@@ -1,0 +1,240 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "defensivo_lin_01",
+      "type": "line",
+      "x": 52,
+      "y": 42,
+      "width": 108,
+      "height": 128,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#9d6b56",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_defensivo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 197014364,
+      "version": 4,
+      "versionNonce": 1590679243,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477582186,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          68,
+          32
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          96,
+          0
+        ],
+        [
+          102,
+          70
+        ],
+        [
+          86,
+          106
+        ],
+        [
+          48,
+          128
+        ],
+        [
+          10,
+          106
+        ],
+        [
+          -6,
+          70
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "defensivo_lin_02",
+      "type": "line",
+      "x": 88,
+      "y": 94,
+      "width": 48,
+      "height": 46,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#868e96",
+      "fillStyle": "solid",
+      "strokeWidth": 3.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_defensivo"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1107082598,
+      "version": 4,
+      "versionNonce": 1937286827,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477592976,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          36,
+          14
+        ],
+        [
+          36,
+          32
+        ],
+        [
+          24,
+          46
+        ],
+        [
+          0,
+          46
+        ],
+        [
+          -12,
+          32
+        ],
+        [
+          -12,
+          14
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a1"
+    },
+    {
+      "id": "defensivo_ell_03",
+      "type": "ellipse",
+      "x": 87,
+      "y": 105.2,
+      "width": 10,
+      "height": 5.6,
+      "angle": -0.7,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_defensivo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 853908492,
+      "version": 2,
+      "versionNonce": 1720819429,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477503674,
+      "link": null,
+      "locked": false,
+      "index": "a2"
+    },
+    {
+      "id": "defensivo_ell_04",
+      "type": "ellipse",
+      "x": 58,
+      "y": 59.8,
+      "width": 8,
+      "height": 4.4,
+      "angle": -0.5,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_defensivo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1455779417,
+      "version": 2,
+      "versionNonce": 1007152619,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477503674,
+      "link": null,
+      "locked": false,
+      "index": "a3"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

@@ -6,15 +6,22 @@ class GameCard extends StatelessWidget {
 
   const GameCard({
     super.key,
-    required this.width
+    required this.width,
   });
 
   @override
   Widget build(BuildContext context) {
-    return Image.asset(
-      'assets/images/welcome_card.png',
-      width: width,
-      height: 350.h,
+    final dpr = MediaQuery.devicePixelRatioOf(context);
+    final cacheWidth = (width * dpr).round().clamp(96, 341);
+
+    return RepaintBoundary(
+      child: Image.asset(
+        'assets/images/welcome_card.png',
+        width: width,
+        height: 134.h,
+        cacheWidth: cacheWidth,
+        filterQuality: FilterQuality.medium,
+      ),
     );
   }
 }

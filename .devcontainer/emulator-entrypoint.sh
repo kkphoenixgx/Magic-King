@@ -73,8 +73,12 @@ until [ "$(adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | t
   sleep 2
 done
 
-# Ativa a barra clássica de 3 botões (Voltar, Home, Recentes)
+# Ativa a barra clássica de 3 botões (Voltar, Home, Recentes) e libera rotação controlada pelos apps
 adb -s emulator-5554 shell cmd overlay enable com.android.internal.systemui.navbar.threebutton 2>/dev/null || true
+adb -s emulator-5554 shell wm set-ignore-orientation-request false 2>/dev/null || true
+adb -s emulator-5554 shell wm fixed-to-user-rotation disabled 2>/dev/null || true
+adb -s emulator-5554 shell wm user-rotation free 2>/dev/null || true
+adb -s emulator-5554 shell settings put system accelerometer_rotation 1 2>/dev/null || true
 
 echo "✅ Android boot concluído! Pronto para conectar via Dev Container (adb connect emulator:5555)"
 sleep 1

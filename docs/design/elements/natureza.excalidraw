@@ -1,0 +1,327 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "natureza_lin_01",
+      "type": "line",
+      "x": 86,
+      "y": 112,
+      "width": 36,
+      "height": 56,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#92400e",
+      "fillStyle": "solid",
+      "strokeWidth": 4.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_natureza"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1956844697,
+      "version": 2,
+      "versionNonce": 554971914,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477772129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          32,
+          56
+        ],
+        [
+          -4,
+          56
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a0"
+    },
+    {
+      "id": "natureza_lin_02",
+      "type": "line",
+      "x": 96,
+      "y": 126,
+      "width": 0,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_natureza"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 58233539,
+      "version": 2,
+      "versionNonce": 1338235542,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477772129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a1"
+    },
+    {
+      "id": "natureza_lin_03",
+      "type": "line",
+      "x": 64,
+      "y": 120,
+      "width": 116,
+      "height": 92,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#4ade80",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_natureza"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 933069164,
+      "version": 2,
+      "versionNonce": 1659716042,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477772129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -18,
+          -8
+        ],
+        [
+          -22,
+          -28
+        ],
+        [
+          -10,
+          -44
+        ],
+        [
+          -6,
+          -62
+        ],
+        [
+          14,
+          -72
+        ],
+        [
+          30,
+          -86
+        ],
+        [
+          50,
+          -82
+        ],
+        [
+          64,
+          -68
+        ],
+        [
+          82,
+          -58
+        ],
+        [
+          94,
+          -36
+        ],
+        [
+          88,
+          -12
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          54,
+          2
+        ],
+        [
+          36,
+          6
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true,
+      "index": "a2"
+    },
+    {
+      "id": "natureza_lin_04",
+      "type": "line",
+      "x": 72,
+      "y": 78,
+      "width": 32,
+      "height": 12,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_natureza"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 525488208,
+      "version": 2,
+      "versionNonce": 2128091094,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477772129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          -12
+        ],
+        [
+          32,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a3"
+    },
+    {
+      "id": "natureza_lin_05",
+      "type": "line",
+      "x": 106,
+      "y": 96,
+      "width": 28,
+      "height": 12,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_natureza"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1133933904,
+      "version": 2,
+      "versionNonce": 204896394,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1798477772129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          -10
+        ],
+        [
+          28,
+          2
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a4"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

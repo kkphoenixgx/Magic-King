@@ -1,0 +1,478 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "abismo_ell_01",
+      "type": "ellipse",
+      "x": 44,
+      "y": 44,
+      "width": 112,
+      "height": 112,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#3b0764",
+      "fillStyle": "solid",
+      "strokeWidth": 5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 688415672,
+      "version": 1,
+      "versionNonce": 1282197143,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "abismo_ell_02",
+      "type": "ellipse",
+      "x": 64,
+      "y": 64,
+      "width": 72,
+      "height": 72,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#0f071c",
+      "fillStyle": "solid",
+      "strokeWidth": 4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 231117933,
+      "version": 1,
+      "versionNonce": 1579249778,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "abismo_lin_03",
+      "type": "line",
+      "x": 103.0,
+      "y": 100.0,
+      "width": 44.33,
+      "height": 37.99,
+      "angle": 0,
+      "strokeColor": "#a855f7",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 77660327,
+      "version": 1,
+      "versionNonce": 1869825141,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.31,
+          2.41
+        ],
+        [
+          -1.4,
+          4.94
+        ],
+        [
+          -4.94,
+          5.98
+        ],
+        [
+          -8.97,
+          4.34
+        ],
+        [
+          -11.48,
+          0.0
+        ],
+        [
+          -10.74,
+          -5.63
+        ],
+        [
+          -6.3,
+          -10.14
+        ],
+        [
+          0.63,
+          -11.19
+        ],
+        [
+          7.4,
+          -7.56
+        ],
+        [
+          10.95,
+          0.0
+        ],
+        [
+          9.17,
+          8.84
+        ],
+        [
+          1.99,
+          15.35
+        ],
+        [
+          -8.33,
+          16.39
+        ],
+        [
+          -17.83,
+          10.78
+        ],
+        [
+          -22.43,
+          0.0
+        ],
+        [
+          -19.6,
+          -12.06
+        ],
+        [
+          -9.68,
+          -20.56
+        ],
+        [
+          4.02,
+          -21.6
+        ],
+        [
+          16.26,
+          -13.99
+        ],
+        [
+          21.9,
+          -0.0
+        ],
+        [
+          18.03,
+          15.28
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "abismo_lin_04",
+      "type": "line",
+      "x": 30.0,
+      "y": 140.0,
+      "width": 13.79,
+      "height": 66.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 230189301,
+      "version": 1,
+      "versionNonce": 806668572,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -5.14,
+          -8.25
+        ],
+        [
+          -6.98,
+          -16.5
+        ],
+        [
+          -4.33,
+          -24.75
+        ],
+        [
+          1.1,
+          -33.0
+        ],
+        [
+          5.82,
+          -41.25
+        ],
+        [
+          6.81,
+          -49.5
+        ],
+        [
+          3.42,
+          -57.75
+        ],
+        [
+          -2.16,
+          -66.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "abismo_lin_05",
+      "type": "line",
+      "x": 170.0,
+      "y": 140.0,
+      "width": 13.79,
+      "height": 66.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1996861709,
+      "version": 1,
+      "versionNonce": 1422502280,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          5.14,
+          -8.25
+        ],
+        [
+          6.98,
+          -16.5
+        ],
+        [
+          4.33,
+          -24.75
+        ],
+        [
+          -1.1,
+          -33.0
+        ],
+        [
+          -5.82,
+          -41.25
+        ],
+        [
+          -6.81,
+          -49.5
+        ],
+        [
+          -3.42,
+          -57.75
+        ],
+        [
+          2.16,
+          -66.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "abismo_lin_06",
+      "type": "line",
+      "x": 100.0,
+      "y": 44.0,
+      "width": 7.88,
+      "height": 24.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1499700436,
+      "version": 1,
+      "versionNonce": 606061055,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.94,
+          -3.0
+        ],
+        [
+          3.99,
+          -6.0
+        ],
+        [
+          2.48,
+          -9.0
+        ],
+        [
+          -0.63,
+          -12.0
+        ],
+        [
+          -3.33,
+          -15.0
+        ],
+        [
+          -3.89,
+          -18.0
+        ],
+        [
+          -1.95,
+          -21.0
+        ],
+        [
+          1.24,
+          -24.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "abismo_lin_07",
+      "type": "line",
+      "x": 64,
+      "y": 166,
+      "width": 72,
+      "height": 8,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_abismo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 633227737,
+      "version": 1,
+      "versionNonce": 1758583906,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          50,
+          8
+        ],
+        [
+          72,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

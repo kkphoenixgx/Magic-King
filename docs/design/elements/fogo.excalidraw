@@ -1,0 +1,429 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "fogo_lin_01",
+      "type": "line",
+      "x": 100,
+      "y": 172,
+      "width": 108,
+      "height": 146,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#f97316",
+      "fillStyle": "solid",
+      "strokeWidth": 4.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 448099524,
+      "version": 1,
+      "versionNonce": 1860797148,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -36,
+          -6
+        ],
+        [
+          -54,
+          -34
+        ],
+        [
+          -48,
+          -76
+        ],
+        [
+          -34,
+          -106
+        ],
+        [
+          -24,
+          -78
+        ],
+        [
+          -12,
+          -120
+        ],
+        [
+          2,
+          -146
+        ],
+        [
+          16,
+          -114
+        ],
+        [
+          26,
+          -80
+        ],
+        [
+          40,
+          -110
+        ],
+        [
+          52,
+          -72
+        ],
+        [
+          54,
+          -34
+        ],
+        [
+          36,
+          -6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true
+    },
+    {
+      "id": "fogo_lin_02",
+      "type": "line",
+      "x": 100,
+      "y": 162,
+      "width": 56,
+      "height": 86,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#fde047",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 107031888,
+      "version": 1,
+      "versionNonce": 871804454,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -22,
+          -8
+        ],
+        [
+          -28,
+          -34
+        ],
+        [
+          -14,
+          -60
+        ],
+        [
+          0,
+          -86
+        ],
+        [
+          14,
+          -60
+        ],
+        [
+          28,
+          -34
+        ],
+        [
+          22,
+          -8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": true
+    },
+    {
+      "id": "fogo_ell_03",
+      "type": "ellipse",
+      "x": 86.5,
+      "y": 131,
+      "width": 11.0,
+      "height": 6,
+      "angle": -1.0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 118076383,
+      "version": 1,
+      "versionNonce": 1276050045,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "fogo_ell_04",
+      "type": "ellipse",
+      "x": 55,
+      "y": 38,
+      "width": 10,
+      "height": 12,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#ef4444",
+      "fillStyle": "solid",
+      "strokeWidth": 2.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1565612436,
+      "version": 1,
+      "versionNonce": 1686252885,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "fogo_ell_05",
+      "type": "ellipse",
+      "x": 137.5,
+      "y": 36.5,
+      "width": 9.0,
+      "height": 11.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "#facc15",
+      "fillStyle": "solid",
+      "strokeWidth": 2.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1023540055,
+      "version": 1,
+      "versionNonce": 785525634,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "fogo_lin_06",
+      "type": "line",
+      "x": 42.0,
+      "y": 86.0,
+      "width": 9.84,
+      "height": 34.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 575498913,
+      "version": 1,
+      "versionNonce": 552271647,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -3.67,
+          -4.25
+        ],
+        [
+          -4.98,
+          -8.5
+        ],
+        [
+          -3.1,
+          -12.75
+        ],
+        [
+          0.78,
+          -17.0
+        ],
+        [
+          4.16,
+          -21.25
+        ],
+        [
+          4.86,
+          -25.5
+        ],
+        [
+          2.44,
+          -29.75
+        ],
+        [
+          -1.55,
+          -34.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "fogo_lin_07",
+      "type": "line",
+      "x": 158.0,
+      "y": 86.0,
+      "width": 9.84,
+      "height": 36.0,
+      "angle": 0,
+      "strokeColor": "#14101C",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.5,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp_fogo"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1902715969,
+      "version": 1,
+      "versionNonce": 1127158672,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1785000000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          3.67,
+          -4.5
+        ],
+        [
+          4.98,
+          -9.0
+        ],
+        [
+          3.1,
+          -13.5
+        ],
+        [
+          -0.78,
+          -18.0
+        ],
+        [
+          -4.16,
+          -22.5
+        ],
+        [
+          -4.86,
+          -27.0
+        ],
+        [
+          -2.44,
+          -31.5
+        ],
+        [
+          1.55,
+          -36.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
